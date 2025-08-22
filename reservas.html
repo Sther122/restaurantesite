@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor & Arte - Reservas</title>
+  <style>
+    body {margin:0;font-family:Arial, sans-serif;background:#0f0f10;color:#fff;}
+    header {position:sticky;top:0;background:#111;padding:15px;border-bottom:1px solid #333;}
+    nav {display:flex;justify-content:center;gap:20px;}
+    nav a {color:#fff;text-decoration:none;padding:8px 12px;border-radius:8px;transition:.3s;}
+    nav a:hover {background:#f59e0b;color:#111;}
+    .form {max-width:600px;margin:40px auto;padding:20px;background:#1b1b1e;border-radius:12px;}
+    label {display:block;margin:10px 0 5px;}
+    input,select,textarea {width:100%;padding:10px;border-radius:8px;border:none;background:#111;color:#fff;margin-bottom:10px;}
+    button {background:#f59e0b;color:#111;border:none;padding:12px 20px;border-radius:8px;cursor:pointer;}
+    button:hover {background:#ffa31a;}
+    footer {background:#111;padding:20px;text-align:center;border-top:1px solid #333;color:#bbb;}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+  <div class="form">
+    <h1>Faça sua Reserva</h1>
+    <form>
+      <label>Nome</label>
+      <input type="text" required>
+      <label>Data</label>
+      <input type="date" required>
+      <label>Hora</label>
+      <input type="time" required>
+      <label>Pessoas</label>
+      <select required>
+        <option>1</option><option>2</option><option>3</option><option>4</option>
+        <option>5</option><option>6</option><option>7</option><option>8+</option>
+      </select>
+      <label>Telefone</label>
+      <input type="tel" placeholder="(21) 96420-1730" required>
+      <label>Observações</label>
+      <textarea rows="3"></textarea>
+      <button type="submit">Enviar Reserva</button>
+    </form>
+  </div>
+  
+</body>
+</html>
